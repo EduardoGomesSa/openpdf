@@ -42,6 +42,7 @@ dependencies:
   printing: ^5.12.0
   syncfusion_flutter_pdfviewer: ^20.4.49
   pdf: ^3.11.1
+  flutter_document_scanner: ^1.1.2
 
 dev_dependencies:
   flutter_test:
